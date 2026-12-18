@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cepo Burger</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--pao:#F3EFE7;--chapa:#16130F;--ched:#F5B800;--soft:#4A443B;--line:#D8CFBF;--card:#FFFFFF}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--pao);color:var(--chapa);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:900;font-stretch:115%;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,5vw,50px);margin-bottom:12px}
+h3{font-size:20px;font-weight:800;font-stretch:105%;margin-bottom:6px}
+p{margin:0 0 12px}
+.band{padding-block:clamp(48px,7vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1180px;margin:0 auto}
+.lead{font-size:clamp(18px,2vw,21px);color:var(--soft);max-width:62ch;margin-bottom:32px}
+.dark{background:var(--chapa);color:var(--pao)}.dark .lead,.dark .s{color:#CFC8BB}
+.white{background:#fff}
+.s{color:var(--soft)}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:820px){.g2,.g3{grid-template-columns:minmax(0,1fr)}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card{background:var(--card);border-radius:18px;padding:24px}
+.dark .card{background:#221E19}
+/* hero */
+.hero{min-height:min(92vh,860px);display:flex;align-items:center}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;width:100%}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}.hero{min-height:0}}
+.eye{font-size:15px;font-weight:600;color:var(--soft);margin-bottom:28px}
+.mark{display:flex;flex-direction:column;gap:6px;margin:22px 0 26px}
+.mark b{font-size:clamp(64px,10vw,124px);font-weight:900;font-stretch:125%;line-height:.88;letter-spacing:-1px}
+.mark span{font-size:clamp(28px,4vw,48px);font-weight:900;font-stretch:125%;line-height:1}
+.tag{font-size:clamp(20px,2.4vw,26px);font-weight:700;margin-bottom:10px}
+.burger{width:100%;max-width:520px;justify-self:center}
+/* nav */
+.nav{display:flex;gap:8px;overflow-x:auto;padding-block:12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--pao)}
+.nav a{flex:none;color:var(--chapa);text-decoration:none;font-weight:700;font-size:15px;padding:10px 14px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.nav a:hover,.nav a:focus-visible{background:#fff;outline:none}
+a:focus-visible{outline:3px solid var(--ched);outline-offset:2px}
+/* facts */
+.fact b{display:block;font-size:clamp(30px,4vw,44px);font-weight:900;font-stretch:115%;line-height:1;margin-bottom:8px}
+/* bars */
+.bars{display:grid;gap:14px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}
+.bar i{grid-column:1/-1;height:12px;border-radius:6px;background:#E6DECF;overflow:hidden}
+.bar i u{display:block;height:100%;background:var(--chapa);border-radius:6px}
+.bar.y i u{background:var(--ched)}
+/* list */
+.rows{border-top:2px solid currentColor}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.dark .row{border-color:#3A332B}
+.row strong{font-size:clamp(22px,3vw,30px);font-weight:800;font-stretch:112%;display:block}
+.row .pr{text-align:right;white-space:nowrap;font-weight:700;font-size:20px}
+.row .pr small{display:block;font-weight:400;font-size:14px;color:#CFC8BB}
+.dead{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 32px;font-size:16px;color:var(--soft)}
+@media(max-width:820px){.dead{grid-template-columns:minmax(0,1fr)}}
+.dead b{color:var(--chapa)}
+/* palette */
+.pal{display:flex;height:92px;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.pal div{display:flex;align-items:flex-end;padding:10px 12px;font-size:14px;font-weight:700}
+.do li,.dont li{margin-bottom:8px}
+ul{padding-left:20px;margin:0}
+/* table */
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:12px 10px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+th{font-size:14px;color:var(--soft);font-weight:700}
+td:first-child{font-weight:800}
+.big{font-size:clamp(40px,6vw,60px);font-weight:900;font-stretch:115%;line-height:1}
+.steps{display:grid;gap:0;border-top:2px solid var(--chapa)}
+.step{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+@media(max-width:820px){.step{grid-template-columns:minmax(0,1fr);gap:4px}}
+.step b{font-size:18px}
+footer{font-size:14px;color:var(--soft)}
+footer a{color:var(--chapa)}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:9em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8.5em;margin-inline-start:-9em;white-space:normal;color:var(--soft);font-weight:400}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="in">
+  <div>
+   <div class="eye">Proposta de hamburgueria · Porto Alegre · dezembro de 2026</div>
+   <svg width="150" height="128" viewBox="0 0 200 170" role="img" aria-label="Símbolo da marca: um cutelo cravado num cepo de açougueiro"><path d="M28 104 V138 A72 16 0 0 0 172 138 V104 Z" fill="#16130F"/><ellipse cx="100" cy="104" rx="72" ry="16" fill="#4A3F35"/><ellipse cx="100" cy="104" rx="46" ry="10" fill="none" stroke="#2B241E" stroke-width="3"/><ellipse cx="100" cy="104" rx="20" ry="4.5" fill="none" stroke="#2B241E" stroke-width="3"/><g transform="rotate(-8 100 104)"><path d="M52 28 H142 Q150 28 150 36 V106 H46 V36 Q46 28 52 28 Z" fill="#16130F" stroke="#F3EFE7" stroke-width="4" stroke-linejoin="round"/><rect x="48" y="98" width="100" height="6" fill="#F5B800"/><circle cx="130" cy="46" r="7" fill="#F3EFE7"/><rect x="150" y="38" width="40" height="15" rx="7.5" fill="#16130F" stroke="#F3EFE7" stroke-width="4"/></g></svg>
+   <h1 class="mark"><b>CEPO</b><span>BURGER</span></h1>
+   <p class="tag">Do corte à chapa.</p>
+   <p class="s" style="max-width:46ch">Hambúrguer e batata por delivery, de sexta a domingo à noite. Aqui está a ideia inteira: o que vende, a marca, o cardápio, as contas e o caminho até o primeiro pedido.</p>
+  </div>
+  <svg class="burger" viewBox="0 0 520 460" role="img" aria-label="Desenho de um hambúrguer em camadas: pão, cheddar escorrendo, dois discos de carne e pão de baixo">
+   <ellipse cx="260" cy="430" rx="210" ry="18" fill="#16130F" opacity=".1"/>
+   <path d="M70 372 H450 Q462 372 462 384 V392 Q462 418 436 418 H84 Q58 418 58 392 V384 Q58 372 70 372 Z" fill="#C88A45"/>
+   <rect x="58" y="372" width="404" height="10" rx="5" fill="#DDA463"/>
+   <rect x="44" y="300" width="432" height="60" rx="28" fill="#16130F"/>
+   <path d="M70 316 H450" stroke="#3A2E24" stroke-width="5" stroke-linecap="round"/>
+   <path d="M38 282 H482 V296 H418 L404 338 L390 296 H200 L186 326 L172 296 H38 Z" fill="#F5B800"/>
+   <rect x="44" y="214" width="432" height="60" rx="28" fill="#16130F"/>
+   <path d="M70 230 H450" stroke="#3A2E24" stroke-width="5" stroke-linecap="round"/>
+   <path d="M38 196 H482 V210 H330 L316 250 L302 210 H120 L108 236 L96 210 H38 Z" fill="#F5B800"/>
+   <path d="M58 190 C58 40 462 40 462 190 Z" fill="#D8994F"/>
+   <path d="M58 190 C58 40 462 40 462 190 Z" fill="none"/>
+   <path d="M110 120 Q170 70 250 72" stroke="#F0C489" stroke-width="12" fill="none" stroke-linecap="round"/>
+   <g fill="#F3EFE7"><ellipse cx="200" cy="104" rx="9" ry="5" transform="rotate(-20 200 104)"/><ellipse cx="270" cy="92" rx="9" ry="5" transform="rotate(10 270 92)"/><ellipse cx="330" cy="110" rx="9" ry="5" transform="rotate(-15 330 110)"/><ellipse cx="380" cy="140" rx="9" ry="5" transform="rotate(25 380 140)"/><ellipse cx="240" cy="140" rx="9" ry="5" transform="rotate(-30 240 140)"/><ellipse cx="160" cy="150" rx="9" ry="5" transform="rotate(15 160 150)"/><ellipse cx="310" cy="160" rx="9" ry="5"/></g>
+  </svg>
+ </div>
+</header>
+
+<nav class="nav band scroll" aria-label="Seções">
+ <a href="#ideia">A ideia</a><a href="#mercado">O que vende</a><a href="#nome">O nome</a><a href="#marca">A marca</a><a href="#cardapio">Cardápio</a><a href="#numeros">Números</a><a href="#caminho">Caminho</a>
+</nav>
+
+<section class="band" id="ideia">
+ <div class="in">
+  <h2>Pouca coisa, muito bem feita</h2>
+  <p class="lead">Um cardápio curto de hambúrgueres clássicos, feito sob encomenda nas noites em que mais se pede delivery, vendido onde o cliente já está.</p>
+  <div class="g4">
+   <div class="card fact"><b>6 itens</b><span class="s">5 lanches e a batata. Menos item, menos desperdício e mais rapidez.</span></div>
+   <div class="card fact"><b>Sex a dom</b><span class="s">19h às 23h, com pedido antecipado para não sobrar carne.</span></div>
+   <div class="card fact"><b>3 canais</b><span class="s">WhatsApp com Pix, iFood e 99Food. O motoboy é do app.</span></div>
+   <div class="card fact"><b>R$ 34,90</b><span class="s">a R$ 42,90 no WhatsApp. No iFood, de R$ 41,90 a R$ 51,90.</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="band white" id="mercado">
+ <div class="in">
+  <h2>O clássico bem feito é o que mais vende</h2>
+  <p class="lead">Hambúrguer foi o item mais pedido do iFood no Brasil em 2025. No RS, o xis lidera os pedidos. Nos cardápios de Porto Alegre, a base é smash com cheddar e maionese da casa.</p>
+  <div class="g2">
+   <div>
+    <h3>O que mais aparece nos cardápios de POA</h3>
+    <div class="bars" style="margin-top:16px">
+     <div class="bar"><span>Cheddar</span><b>7 de 11 burgers</b><i><u style="width:64%"></u></i></div>
+     <div class="bar"><span>Cebola (roxa, na chapa, crispy, caramelizada)</span><b>6</b><i><u style="width:55%"></u></i></div>
+     <div class="bar"><span>Bacon</span><b>5</b><i><u style="width:45%"></u></i></div>
+     <div class="bar"><span>Picles</span><b>4</b><i><u style="width:36%"></u></i></div>
+     <div class="bar"><span>Barbecue</span><b>2</b><i><u style="width:18%"></u></i></div>
+    </div>
+    <p class="s" style="font-size:14px;margin-top:14px">Contagem no cardápio completo da Pretti Burger e nas listas de 2025 e 2026 do Jornal do Comércio. O iFood não permite leitura automática dos cardápios.</p>
+   </div>
+   <div>
+    <h3>Como o cardápio responde</h3>
+    <div class="steps" style="margin-top:16px">
+     <div class="step"><b>Clássico</b><span class="s">Cheeseburger e x-salada são os mais pedidos do país.</span></div>
+     <div class="step"><b>Bacon e Smash</b><span class="s">A combinação que domina os cardápios da cidade.</span></div>
+     <div class="step"><b>Costela</b><span class="s">Costela com queijo colonial é o mais pedido do Capitão, e quase ninguém mais faz.</span></div>
+     <div class="step"><b>Xis</b><span class="s">O lanche nº 1 do RS no iFood, numa versão com smash.</span></div>
+     <div class="step"><b>Batata</b><span class="s">O item que deixa mais lucro por real vendido.</span></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="nome">
+ <div class="in">
+  <h2>Cepo Burger</h2>
+  <p class="lead">O cepo é o tronco onde o açougueiro corta a carne. No símbolo, o cutelo está cravado nele. O nome é curto, só nosso, e o "Burger" diz na hora o que vendemos.</p>
+  <div class="g3" style="margin-bottom:36px">
+   <div class="card"><h3>Som forte no começo</h3><p class="s" style="margin:0">Estudos sobre nomes de marca mostram que os que começam com C, T, P ou B são lembrados e reconhecidos mais vezes.</p></div>
+   <div class="card"><h3>Lembra carne</h3><p class="s" style="margin:0">Não depende de moda nenhuma e cabe em caixa, camiseta e fachada.</p></div>
+   <div class="card"><h3>Livre</h3><p class="s" style="margin:0">Testamos 16 nomes. Cepo Burger não aparece no Instagram: conferimos no próprio app, não só no Google.</p></div>
+  </div>
+  <h3>Os que ficaram pelo caminho</h3>
+  <div class="dead" style="margin-top:10px">
+   <span><b>Interfone</b> · bom, mas contava que era feito em casa</span>
+   <span><b>Xucro</b> · reserva: forte, mas soa bruto para quem é de fora</span>
+   <span><b>Coice, Bagual, Crosta, Guaipeca</b> · já existem</span>
+   <span><b>Tição</b> · também é usado como xingamento racista</span>
+   <span><b>Cutelo</b> · já tinha quatro contas no Instagram, uma até com cutelo no logo</span>
+   <span><b>Bigorna</b> · reserva: boa para smash, mas pediria símbolo novo</span>
+   <span><b>Corte certo</b> (frase) · já é nome de barbearia</span>
+  </div>
+ </div>
+</section>
+
+<section class="band white" id="marca">
+ <div class="in">
+  <h2>Três cores, uma fonte, nada sobrando</h2>
+  <p class="lead">Arte de hamburgueria costuma ter informação demais e cara de montagem. A nossa aposta é o contrário: espaço vazio, a foto do lanche como estrela e uma cor de destaque só.</p>
+  <div class="g2">
+   <div>
+    <div class="pal" role="img" aria-label="Proporção das cores: pão 60%, chapa 32%, cheddar 8%">
+     <div style="width:60%;background:#F3EFE7">Pão 60%</div>
+     <div style="width:32%;background:#16130F;color:#F3EFE7">Chapa 32%</div>
+     <div style="width:8%;background:#F5B800"></div>
+    </div>
+    <div class="steps" style="margin-top:20px">
+     <div class="step"><b>Pão · #F3EFE7</b><span class="s">O tom do miolo do brioche, para o fundo. Deixa o lanche ser a parte mais colorida da arte.</span></div>
+     <div class="step"><b>Chapa · #16130F</b><span class="s">Texto e áreas escuras: o ferro onde o smash ganha crosta.</span></div>
+     <div class="step"><b>Cheddar · #F5B800</b><span class="s">Queijo derretido e batata dourada. Aparece uma vez só em cada peça.</span></div>
+     <div class="step"><b>Archivo</b><span class="s">Uma família só: larga e pesada no nome, normal no resto.</span></div>
+    </div>
+    <p class="s" style="font-size:15px;margin-top:16px">Por que não vermelho: a ideia de que vermelho dá fome tem pouca base científica, e vermelho com preto é a cara de churrascaria e de metade das hamburguerias. O que dá confiança é a cor combinar com a marca e se repetir em tudo.</p>
+   </div>
+   <div style="display:grid;gap:16px">
+    <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">
+     <svg width="112" height="112" viewBox="0 0 104 104" role="img" aria-label="Foto de perfil amarela"><circle cx="52" cy="52" r="52" fill="#F5B800"/><g transform="translate(12 18) scale(.4)"><path d="M28 104 V138 A72 16 0 0 0 172 138 V104 Z" fill="#16130F"/><ellipse cx="100" cy="104" rx="72" ry="16" fill="#4A3F35"/><g transform="rotate(-8 100 104)"><path d="M52 28 H142 Q150 28 150 36 V106 H46 V36 Q46 28 52 28 Z" fill="#16130F" stroke="#F5B800" stroke-width="4" stroke-linejoin="round"/><rect x="48" y="98" width="100" height="6" fill="#F3EFE7"/><circle cx="130" cy="46" r="7" fill="#F5B800"/><rect x="150" y="38" width="40" height="15" rx="7.5" fill="#16130F" stroke="#F5B800" stroke-width="4"/></g></g></svg>
+     <svg width="112" height="112" viewBox="0 0 104 104" role="img" aria-label="Foto de perfil clara"><circle cx="52" cy="52" r="52" fill="#F3EFE7"/><g transform="translate(12 18) scale(.4)"><path d="M28 104 V138 A72 16 0 0 0 172 138 V104 Z" fill="#16130F"/><ellipse cx="100" cy="104" rx="72" ry="16" fill="#4A3F35"/><g transform="rotate(-8 100 104)"><path d="M52 28 H142 Q150 28 150 36 V106 H46 V36 Q46 28 52 28 Z" fill="#16130F" stroke="#F3EFE7" stroke-width="4" stroke-linejoin="round"/><rect x="48" y="98" width="100" height="6" fill="#F5B800"/><circle cx="130" cy="46" r="7" fill="#F3EFE7"/><rect x="150" y="38" width="40" height="15" rx="7.5" fill="#16130F" stroke="#F3EFE7" stroke-width="4"/></g></g></svg>
+     <div><b>@cepo.burger</b><br><span class="s" style="font-size:15px">Foto de perfil no Instagram e no TikTok, e adesivo que lacra o saco.</span></div>
+    </div>
+    <div class="card" style="background:#F3EFE7"><h3>Nas nossas artes</h3><ul class="do s"><li>Uma informação principal por arte.</li><li>Foto real: fundo liso, luz de lado, mordida de verdade.</li><li>Margens largas e tudo alinhado.</li></ul></div>
+    <div class="card" style="background:#16130F;color:#F3EFE7"><h3>Nunca</h3><ul class="dont" style="color:#CFC8BB"><li>Degradê, brilho ou fumaça falsa.</li><li>Cinco promoções e selos na mesma arte.</li><li>Letra cursiva de "gourmet" ou cor nova a cada post.</li></ul></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band dark" id="cardapio">
+ <div class="in">
+  <h2>O cardápio</h2>
+  <p class="lead">Nomes simples, uma linha de descrição. O preço maior é o do WhatsApp; o menor, embaixo, é o do iFood, que fica com cerca de 26% do pedido.</p>
+  <div class="rows">
+   <div class="row"><div><strong>Clássico</strong><span class="s">Blend 160 g, cheddar, salada e maionese da casa</span></div><div class="pr">34,90<small>iFood 41,90</small></div></div>
+   <div class="row"><div><strong>Bacon</strong><span class="s">Cheddar duplo, bacon e cebola caramelizada</span></div><div class="pr">38,90<small>iFood 46,90</small></div></div>
+   <div class="row"><div><strong>Smash</strong><span class="s">Dois de 90 g, cheddar, cebola na chapa e picles</span></div><div class="pr">36,90<small>iFood 44,90</small></div></div>
+   <div class="row"><div><strong>Costela</strong><span class="s">Blend de costela, queijo colonial e chimichurri</span></div><div class="pr">42,90<small>iFood 51,90</small></div></div>
+   <div class="row"><div><strong>Xis</strong><span class="s">Pão de xis prensado, smash, ovo e salada</span></div><div class="pr">39,90<small>iFood 47,90</small></div></div>
+   <div class="row"><div><strong>Batata</strong><span class="s">Páprica e maionese da casa</span></div><div class="pr">16,90<small>iFood 19,90</small></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="numeros">
+ <div class="in">
+  <h2>Cada lanche deixa de R$ 15 a R$ 23</h2>
+  <p class="lead">Custos com carne a R$ 40 o kg, brioche de padaria e embalagem kraft, mais 5% de perda. Já descontadas as taxas de cada canal.</p>
+  <div class="white card" style="padding:8px 20px;margin-bottom:32px">
+   <table class="stack">
+    <thead><tr><th>Item</th><th>Custo</th><th>WhatsApp</th><th>Sobra</th><th>iFood</th><th>Sobra</th></tr></thead>
+    <tbody>
+     <tr><td>Clássico</td><td>16,12</td><td>34,90</td><td>18,43</td><td>41,90</td><td>14,80</td></tr>
+     <tr><td>Bacon</td><td>18,01</td><td>38,90</td><td>20,50</td><td>46,90</td><td>16,60</td></tr>
+     <tr><td>Smash</td><td>17,59</td><td>36,90</td><td>18,94</td><td>44,90</td><td>15,55</td></tr>
+     <tr><td>Costela</td><td>19,50</td><td>42,90</td><td>22,98</td><td>51,90</td><td>18,81</td></tr>
+     <tr><td>Xis</td><td>16,69</td><td>39,90</td><td>22,81</td><td>47,90</td><td>18,66</td></tr>
+     <tr><td>Batata</td><td>5,85</td><td>16,90</td><td>10,88</td><td>19,90</td><td>8,84</td></tr>
+    </tbody>
+   </table>
+  </div>
+  <div class="g2">
+   <div class="card">
+    <h3>Começo: 100 lanches e 40 batatas por mês</h3>
+    <div class="big" style="margin:12px 0 4px">R$ 1.687</div>
+    <p class="s">de sobra no mês, R$ 843 para cada sócio, sobre R$ 4.879 de vendas.</p>
+    <div class="bars">
+     <div class="bar"><span>Ingredientes e embalagem</span><b>R$ 1.965</b><i><u style="width:40%"></u></i></div>
+     <div class="bar"><span>Taxas e mensalidade dos apps</span><b>R$ 790</b><i><u style="width:16%"></u></i></div>
+     <div class="bar"><span>Fixos (imposto, anúncios, outros)</span><b>R$ 437</b><i><u style="width:9%"></u></i></div>
+     <div class="bar y"><span>Sobra</span><b>R$ 1.687</b><i><u style="width:35%"></u></i></div>
+    </div>
+   </div>
+   <div class="card">
+    <h3>Crescendo: 160 lanches e 60 batatas por mês</h3>
+    <div class="big" style="margin:12px 0 4px">R$ 3.011</div>
+    <p class="s">de sobra no mês, R$ 1.505 para cada sócio, sobre R$ 7.742 de vendas.</p>
+    <div class="bars">
+     <div class="bar"><span>Ingredientes e embalagem</span><b>R$ 3.129</b><i><u style="width:40%"></u></i></div>
+     <div class="bar"><span>Taxas e mensalidade dos apps</span><b>R$ 1.165</b><i><u style="width:15%"></u></i></div>
+     <div class="bar"><span>Fixos (imposto, anúncios, outros)</span><b>R$ 437</b><i><u style="width:6%"></u></i></div>
+     <div class="bar y"><span>Sobra</span><b>R$ 3.011</b><i><u style="width:39%"></u></i></div>
+    </div>
+    <p class="s" style="font-size:15px;margin:14px 0 0">Nesse ritmo o faturamento passa de R$ 81 mil por ano, o limite do MEI. Aí a empresa precisa ser ME.</p>
+   </div>
+  </div>
+  <p class="s" style="font-size:14px;margin-top:20px">Metade dos pedidos pelo WhatsApp, 40% pelo iFood e 10% pelo 99Food. A sobra não paga o trabalho de vocês: é o que sobra depois de tudo. Costela e Xis usam custos estimados (costela moída a R$ 52 o kg, queijo colonial a R$ 70 o kg).</p>
+ </div>
+</section>
+
+<section class="band white" id="caminho">
+ <div class="in">
+  <h2>O caminho até o primeiro pedido</h2>
+  <p class="lead">Nessa ordem, porque cada passo depende do anterior.</p>
+  <div class="steps">
+   <div class="step"><b>Formato da empresa</b><span class="s">O MEI não aceita sócio. Ou a empresa fica no nome de um, ou abrimos uma ME juntos no Simples Nacional. É a primeira decisão.</span></div>
+   <div class="step"><b>CNPJ e CNAE</b><span class="s">Código 5620-1/04, fornecimento de alimentos para consumo em domicílio. Sem CNAE de alimentação o iFood recusa o cadastro.</span></div>
+   <div class="step"><b>Vigilância Sanitária</b><span class="s">Carne crua moída deve exigir alvará sanitário. Confirmar com a Vigilância de Porto Alegre e fazer o curso de boas práticas.</span></div>
+   <div class="step"><b>Marca</b><span class="s">Criar @cepo.burger no Instagram e no TikTok, conferir o nome no iFood e consultar "Cepo" no INPI (classe 43).</span></div>
+   <div class="step"><b>Fornecedores e testes</b><span class="s">Açougue para o blend, padaria para o brioche, embalagens. Três rodadas de teste com amigos e a ficha técnica com os preços reais.</span></div>
+   <div class="step"><b>Fotos</b><span class="s">Uma tarde de fotos dos seis itens, com fundo liso e luz de lado. É o que vende no app.</span></div>
+   <div class="step"><b>Abrir</b><span class="s">Primeiro WhatsApp e Instagram com entrega por app de motoboy. Depois iFood (Plano Entrega) e 99Food.</span></div>
+  </div>
+  <p class="s" style="margin-top:20px">Investimento inicial estimado: R$ 1.500 a R$ 3.000, entre chapa, prensa, balança, termômetro, embalagens com adesivo, curso e fotos.</p>
+ </div>
+</section>
+
+
+
+<footer class="band">
+ <div class="in">
+  <p>Valores estimados em dezembro de 2026 a partir de preços de mercado em Porto Alegre e das taxas publicadas dos apps (iFood: 23% de comissão mais 3,2% do pagamento online no Plano Entrega). A taxa do 99Food é estimativa. Dados de consumo: retrospectiva iFood 2025, Jornal do Comércio (abril de 2026) e CNN Brasil (maio de 2026).</p>
+  <p style="margin:0">Cepo Burger · Porto Alegre</p>
+ </div>
+</footer>
+
+</body>
+</html>
